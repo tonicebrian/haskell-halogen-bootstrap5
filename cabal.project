@@ -1,0 +1,6 @@
+packages: .
+
+source-repository-package
+  type: git
+  location: https://github.com/Swordlash/haskell-halogen.git
+  tag: 29d7336e3c6f37485b19107338201fddcbf53a8e
